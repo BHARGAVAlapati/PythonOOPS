@@ -1,0 +1,25 @@
+  
+251  git init
+  252  git remote add origin https://github.com/BHARGAVAlapati/March15.git 
+  253  git checkout -b feature/csv
+  254  git pull
+  255  git add .
+  256  git status
+  257  git add data requirements.txt src/
+  258  git status
+  259  git add README.md
+  260  git status
+  261  git commit -m "first commit"
+  262  git status
+  263  git push
+  264  git push --set-upstream origin feature/csv  // ila okkasari setup chesthe , next nunchi just "git push" tho code add cheyyachu
+  265  git pull
+  266  git pull
+  267  git push
+  268  git add src
+  269  git status
+  270  git pull
+  271  git commit -m "second commit"
+  272  git pull
+  273  git pull
+  274  history

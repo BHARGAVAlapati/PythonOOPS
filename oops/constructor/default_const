@@ -1,0 +1,37 @@
+# default constructor
+
+class Defaultt:
+
+    def greet(self):
+        print("good morning Ganesh mowa: sorry he will wakeup afternoon , Good afternoon")
+
+jds = Defaultt()
+jds.greet()
+
+# non parameterized
+class NonPara:
+    def __init__(self):
+        print("bhargav")
+    
+    def ready(self):
+        print("i am ready")
+# parameterized
+
+class Param :
+    def __init__(self ,name , age):
+        self.name = name
+        self.age = age
+    
+    def runn (self):
+        print(self.name ," is running")
+
+p1 = Param("bhargav",25)
+p1.runn()
+
+        
+
+
+
+
+
+

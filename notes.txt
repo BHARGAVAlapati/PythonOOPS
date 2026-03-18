@@ -1,0 +1,22 @@
+
+types of variables:
+1. Local variables => will declare inside the function
+2. Global variables => will declare ouside the function , we can access it 
+                       inside function using keyword "global"
+
+Day 2: -----------------class methods--------------------
+1. Instance method 
+ here there will be Instance variable declare inside the function , to access it we use
+ keyword => self
+2. Class method
+3. Static method
+
+| Feature                   | Instance Method          | Class Method         | Static Method            |
+| ------------------------- | ------------------------ | -------------------- | ------------------------ |
+| Decorator                 | ❌ None                   | ✅ `@classmethod`     | ✅ `@staticmethod`        |
+| First Parameter           | `self`                   | `cls`                | ❌ None                   |
+| Access Instance Variables | ✅ Yes                    | ❌ No                 | ❌ No                     |
+| Access Class Variables    | ✅ Yes                    | ✅ Yes                | ❌ No                     |
+| Use Case                  | Object-specific behavior | Class-level behavior | General utility function |
+
+
